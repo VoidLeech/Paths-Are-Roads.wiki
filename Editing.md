@@ -1,5 +1,5 @@
 ### Editing the data pack
-We recommend making a new datapack that overrides functions/predicates and adds to tags rather than editing the data pack itself. See the [Minecraft Wiki on Tag Json Format](https://minecraft.wiki/w/Tag#JSON_format). Note that in 1.21.1, the file paths for tags got changed from what had been the standard, so the wiki might have the wrong path depending on the version you're wanting to edit. You can always open up the pack or pop into the respective branch to see what the proper path is.
+We recommend making a new datapack that overrides functions/predicates and adds to tags rather than editing the data pack file itself if you just want to make your stuff work with the pack; see the [Minecraft Wiki on Tag Json Format](https://minecraft.wiki/w/Tag#JSON_format). Note that in 1.21.1, the file paths for tags got changed from what had been the standard, so the wiki might have the wrong path depending on the version you're wanting to edit. You can always open up the pack or pop into the respective branch to see what the proper path is. If you want to PR then clone and edit all you want.
 
 #### Supporting new blocks
 Blocks that have to count as path are tagged `paths_are_roads:paths`. It is recommended that you copy your changes/additions to the item tag of the same name as well, so you can search for which blocks count as paths in-game.  
